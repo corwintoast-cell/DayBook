@@ -169,64 +169,81 @@ input[type="range"]::-webkit-slider-runnable-track {
     opacity: 0.4;
     cursor: not-allowed;
 }
-/* BIG MOBILE SELECTABLE OPTIONS */
-
-.day-type-card button,
-.highlight-card button,
-.weather-card button {
-    width: 100%;
-    min-height: 90px;
-    padding: 25px 20px;
-
-    font-size: 30px;
-    font-weight: 800;
-    color: white;
-
-    border-radius: 18px;
-    margin: 12px 0;
-}
-
-/* Make all card text white and bold */
-
-.day-type-card,
-.highlight-card,
-.weather-card {
-    color: white;
-    font-weight: bold;
-}
-
-.day-type-card p,
-.highlight-card p,
-.weather-card p {
-    color: white;
-    font-size: 25px;
-    font-weight: 800;
-}
-
-/* Make selected options stand out */
-
-.day-type-card button.selected,
-.highlight-card button.selected,
-.weather-card button.selected {
-    color: white;
-    font-weight: 900;
-
-.day-type-card button,
-.highlight-card button,
-.weather-card button {
-    min-height: 100px;
-    margin: 16px 0;
-    padding: 28px;
-
-    touch-action: manipulation;
-    -webkit-tap-highlight-color: transparent;
-}
-
-/* Make selection visually obvious */
-.day-type-card button.selected,
-.highlight-card button.selected,
-.weather-card button.selected {
-    outline: 3px solid #A78BFA;
-    outline-offset: 3px;
-}
+/* MOBILE LAYOUT */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+    h1 {
+        font-size: 52px;
+    }
+    h2 {
+        font-size: 38px;
+    }
+    p {
+        font-size: 25px;
+        line-height: 1.6;
+    }
+    .rating-card,
+    .day-type-card,
+    .weather-card,
+    .highlight-card,
+    .distribution-card {
+        width: 100%;
+        max-width: none;
+        box-sizing: border-box;
+        padding: 40px 28px;
+        margin: 28px auto;
+        border-radius: 24px;
+    }
+    button {
+        font-size: 25px;
+        padding: 20px 28px;
+        min-height: 65px;
+    }
+    input, select {
+        font-size: 24px;
+        min-height: 55px;
+    }
+    #wrapped-section {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 35px 24px;
+    }
+    /* Selectable options */ 
+    .day-type-card button,
+    .highlight-card button,
+    .weather-card button {
+        width: 100%;
+        min-height: 100px;
+        margin: 16px 0;
+        padding: 28px;
+        font-size: 30px;
+        font-weight: 800;
+        color: white;
+        border-radius: 18px;
+        touch-action: manipulation;
+        -webkit-tap-highlight-color: transparent;
+    }
+    .day-type-card,
+    .highlight-card,
+    .weather-card {
+        color: white;
+        font-weight: bold;
+    }
+    .day-type-card p,
+    .highlight-card p,
+    .weather-card p {
+        color: white;
+        font-size: 25px;
+        font-weight: 800;
+    }
+    .day-type-card button.selected,
+    .highlight-card button.selected,
+    .weather-card button.selected {
+        color: white;
+        font-weight: 900;
+        outline: 3px solid #A78BFA;
+        outline-offset: 3px;
+    }
 }
