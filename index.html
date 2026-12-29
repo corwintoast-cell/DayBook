@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DayBook</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h1>Daybook</h1>
+    <p>A little website to rate each day</p>
+    <h2 class="year">2027</h2>
+    <div class="rating-card">
+    <h2>Today's rating</h2>
+    <p>please rate your day from 0-100</p>
+    <input id="rating-slider" type="range" max="100" min="0" value="50" step="1">
+    <p id="rating-value" class="rating-number">50</p>
+    <button id="save-button">Save rating</button>
+    <p id="save-message"></p>
+    </div>
+    <div class="day-type-card">
+        <h2>What kind of day was it?</h2>
+        <button>Productive</button>
+        <button>Relaxing</button>
+        <button>Adventurous</button>
+        <button>Social</button>
+        <button>Quiet</button>
+        <button>Busy</button>
+        <button>Creative</button>
+        <button>Travel</button>
+        <button>School/Work</button>
+        <button>Special</button>
+    </div>
+    <div class="highlight-card">
+        <h2>Today's Highlight</h2>
+        <button>Achievement</button>
+        <button>Time with people</button>
+        <button>Personal Growth</button>
+        <button>Something New</button>
+        <button>Fun experience</button>
+        <button>Ordinary Day</button>
+        <button>Other</button>
+    </div>
+    <div class="weather-card">
+        <h2>What's in the sky?</h2>
+        <button>Sunny</button>
+        <button>Partly Cloudy</button>
+        <button>Cloudy</button>
+        <button>Rainy</button>
+        <button>Stormy</button>
+        <button>Snowy</button>
+        <button>Foggy</button>
+    </div>
+    <div class="calendar-card">
+        <h2>2027 Calendar</h2>
+        <div class="calendar-header">
+            <button id="prev-month">←</button>
+            <h2 id="month-name">January</h2>
+            <button id="next-month">→</button>
+        </div>
+        <div class="calendar-weekdays">
+                <div>Sun</div>
+                <div>Mon</div>
+                <div>Tue</div>
+                <div>Wed</div>
+                <div>Thu</div>
+                <div>Fri</div>
+                <div>Sat</div>
+        </div>
+        <div class="calendar-grid" id="calendar-grid">
+
+        </div>
+    </div>
+    <div class="entry-viewer">
+        <h2 id="entry-date">Select a day</h2>
+        <p id="entry-rating"></p>
+        <p id="entry-day-types"></p>
+        <p id="entry-highlight"></p>
+        <p id="entry-weather"></p>
+    </div>
+
+<div id="wrapped-section" hidden>
+
+    <div class="wrapped-slide active">
+        <h1>2027</h1>
+        <h2>YOUR YEAR IN REVIEW</h2>
+        <p>DAYBOOK WRAPPED</p>
+    </div>
+
+    <div class="wrapped-slide">
+        <h1>YOUR YEAR AT A GLANCE</h1>
+        <h2 id="total-days"></h2>
+        <h2 id="average-rating"></h2>
+    </div>
+
+    <div class="wrapped-slide">
+        <h1>THE RATING DISTRIBUTION</h1>
+        <div class="distribution-card">
+            <p id="range-0-20"></p>
+            <p id="range-21-40"></p>
+            <p id="range-41-60"></p>
+            <p id="range-61-80"></p>
+            <p id="range-81-100"></p>
+        </div>
+    </div>
+
+    <div class="wrapped-slide">
+        <h1>YOUR KIND OF DAYS</h1>
+        <h2 id="most-common-day-type"></h2>
+    </div>
+
+    <div class="wrapped-slide">
+        <h1>THE HIGHLIGHTS</h1>
+        <h2 id="most-common-highlight"></h2>
+    </div>
+
+    <div class="wrapped-slide">
+        <h1>YOUR BEST AND WORST DAYS</h1>
+        <h2 id="best-day"></h2>
+        <h2 id="worst-day"></h2>
+    </div>
+
+    <div class="wrapped-slide">
+        <h1>YOUR MONTHLY RECAP</h1>
+        <h2 id="best-month"></h2>
+        <h2 id="worst-month"></h2>
+    </div>
+
+    <div class="wrapped-slide">
+        <h1>UNDER THE WEATHER</h1>
+        <h2 id="best-weather"></h2>
+        <h2 id="worst-weather"></h2>
+    </div>
+
+    <div class="wrapped-slide">
+        <h1>YOUR DAILY RHYTHM</h1>
+        <h2 id="average-time"></h2>
+    </div>
+
+    <div class="wrapped-slide">
+        <h1>THAT WAS 2027.</h1>
+        <p>Thanks for keeping track.</p>
+    </div>
+
+    <div class="wrapped-navigation">
+        <button id="wrapped-prev">Previous</button>
+        <p id="wrapped-progress">1 / 10</p>
+        <button id="wrapped-next">Next</button>
+    </div>
+
+</div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
