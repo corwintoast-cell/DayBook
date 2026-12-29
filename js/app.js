@@ -590,3 +590,19 @@ wrappedNext.addEventListener("click", function() {
 
 
 showWrappedSlide();
+
+
+
+// Register DayBook service worker
+
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function() {
+        navigator.serviceWorker.register("./service-worker.js")
+            .then(function() {
+                console.log("DayBook is ready!");
+            })
+            .catch(function(error) {
+                console.log("Service worker registration failed:", error);
+            });
+    });
+}
