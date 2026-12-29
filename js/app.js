@@ -142,6 +142,7 @@ saveButton.addEventListener("click", function() {
         rating: savedRating,
         savedAt: Date.now()
     };
+    entries[saveData] = dayData;
 
     localStorage.setItem("daybookEntries", JSON.stringify(entries));
     checkWrappedUnlock();
